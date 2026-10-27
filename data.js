@@ -28,7 +28,7 @@ const timeline = [
   },
   {
     date: "jul 30, food court",
-    caption: "you looking off like a movie scene. i was just staring",
+    caption: "you looking off like a movie scene. i couldn't stop staring",
     img: "images/mall-foodcourt.jpg",
     alt: "Yashu sitting at a table in the food court",
     pos: "50% 35%",
