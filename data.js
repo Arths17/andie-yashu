@@ -84,40 +84,40 @@ const timeline = [
 // you can add or remove as many as you want
 const reasons = [
   {
-    front: "your laugh",
-    back: "you start laughing before you finish the story and then can't finish it. best part of my day, every time.",
+    front: "tongue out in every photo",
+    back: "i went through all our pictures to make this site and you do it in like half of them. i'm not mad.",
   },
   {
-    front: "you're always cold",
-    back: "and you steal my hoodie like it's a law. i stopped pretending i want it back.",
+    front: "you fall asleep on me",
+    back: "library date no. 2, your head on my shoulder. i did not move. i would've stayed like that all day.",
   },
   {
-    front: "car karaoke",
-    back: "full volume, zero shame, hitting every note except the actual notes. i'd drive anywhere for it.",
+    front: "you said yes",
+    back: "to the hoco sign, in front of a fountain, with me being extremely nervous. best yes of my life.",
   },
   {
-    front: "you remember the small stuff",
-    back: "my order, my dumb stories, the name of my cousin's dog. nobody does that. you do it casually.",
+    front: "housewife",
+    back: "it's your song and you love it so much. now i hear it and i just think of you.",
   },
   {
-    front: "you're bossy about food",
-    back: "'no, get the other one' and you're right every single time. it's annoying and i love it.",
+    front: "long distance feels small",
+    back: "i don't get to see you as much as i want, but every time i do it's worth the wait.",
   },
   {
-    front: "your 2am texts",
-    back: "half sentences, no punctuation, completely unhinged. my favorite thing in my phone.",
+    front: "you cover my face",
+    back: "at hoco, for no reason at all. still the cutest thing ever.",
   },
   {
-    front: "kind of intimidating",
-    back: "until you smile and it's just you being a goofball. i got lucky and got to see both.",
+    front: "forty selfies",
+    back: "you never say no to one more. i look a mess in all of them. you look amazing in all of them.",
   },
   {
-    front: "you dance while the food heats up",
-    back: "no music on, just vibes. i pretend i'm busy so i can keep watching.",
+    front: "that giant drink",
+    back: "grapevine, the day i asked you out. you held it like a trophy. i was already gone.",
   },
   {
-    front: "you make me do things",
-    back: "go places, try stuff, get off the couch. honestly it's your fault i have a social life now.",
+    front: "matching green",
+    back: "you looked so good at hoco i forgot how to talk. my tie was just along for the ride.",
   },
   {
     front: "you picked me",
