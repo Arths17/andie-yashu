@@ -164,7 +164,7 @@ const songs = [
 // keep it short, it types out one letter at a time
 const letter = [
   "i'm bad at this stuff so i made a website instead.",
-  "i asked you out at grapevine on july 30th and you said yes, which still feels fake. then the library, the fountain with the sign, hoco in matching green, you asleep on my shoulder. i replay all of it.",
+  "i asked you out at grapevine on july 30th and you said yes, which i can't believe you ever did. then the library, the fountain with the sign, hoco in matching green, you asleep on my shoulder. i replay all of it.",
   "you listen when i need to talk, even about stuff you've never heard of. you're louder than anyone when something goes right for me, and you push me to do my best without it ever feeling like pressure. thinking about our future is why i've been locking in. that's you.",
   "we're long distance, kind of, and i miss you way more than i know how to say. i miss being part of your day, even the boring parts. next time i see you i'm picking you up and spinning you around. no warning.",
   "and we laugh about everything. your tams stories, f1, nothing at all. you make normal stuff my favorite part of the day.",
