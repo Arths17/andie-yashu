@@ -63,9 +63,10 @@ const timeline = [
   },
   {
     date: "library date no. 2",
-    caption: "add what happened on the second one",
+    caption: "you fell asleep on me. i did not move, obviously",
     img: "images/library.jpg",
-    alt: "the two of us at the library",
+    alt: "Yashu asleep against Andie's shoulder at the library",
+    pos: "50% 40%",
   },
   {
     date: "hoco",
