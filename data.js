@@ -84,40 +84,48 @@ const timeline = [
 // you can add or remove as many as you want
 const reasons = [
   {
+    front: "you listen to me yap",
+    back: "you didn't even know what DCI was and you sat through all of it anyway. you let me talk whenever i need to.",
+  },
+  {
+    front: "you're so caring",
+    back: "you notice when i need someone and you're just there. every single time.",
+  },
+  {
+    front: "you say congrats like you mean it",
+    back: "you get actually happy when something goes right for me. it makes the whole thing feel bigger.",
+  },
+  {
+    front: "you push me",
+    back: "you're always trying to get me to do my best, and it works. i want to make you proud.",
+  },
+  {
+    front: "your tams stories",
+    back: "you start telling one and five minutes later we're both dying laughing.",
+  },
+  {
+    front: "f1 talk with you",
+    back: "we start on f1 and end up laughing about random stuff for an hour. my favorite conversations.",
+  },
+  {
+    front: "you helped me lock in",
+    back: "thinking about our future made me take studying way more seriously. that's all you.",
+  },
+  {
+    front: "you fall asleep on me",
+    back: "library date no. 2, your head on my shoulder. i did not move. i'd have stayed all day.",
+  },
+  {
     front: "tongue out in every photo",
     back: "i went through all our pictures to make this site and you do it in like half of them. i'm not mad.",
   },
   {
-    front: "you fall asleep on me",
-    back: "library date no. 2, your head on my shoulder. i did not move. i would've stayed like that all day.",
+    front: "i miss you so much",
+    back: "i miss just being around you. i want to be part of your day, even the boring parts.",
   },
   {
-    front: "you said yes",
-    back: "to the hoco sign, in front of a fountain, with me being extremely nervous. best yes of my life.",
-  },
-  {
-    front: "housewife",
-    back: "it's your song and you love it so much. now i hear it and i just think of you.",
-  },
-  {
-    front: "long distance feels small",
-    back: "i don't get to see you as much as i want, but every time i do it's worth the wait.",
-  },
-  {
-    front: "you cover my face",
-    back: "at hoco, for no reason at all. still the cutest thing ever.",
-  },
-  {
-    front: "forty selfies",
-    back: "you never say no to one more. i look a mess in all of them. you look amazing in all of them.",
-  },
-  {
-    front: "that giant drink",
-    back: "grapevine, the day i asked you out. you held it like a trophy. i was already gone.",
-  },
-  {
-    front: "matching green",
-    back: "you looked so good at hoco i forgot how to talk. my tie was just along for the ride.",
+    front: "next time i'm spinning you",
+    back: "when i see you i'm hugging you and spinning you around. no warning. get ready.",
   },
   {
     front: "you picked me",
@@ -129,7 +137,7 @@ const reasons = [
 const surprise = {
   front: "tap for a surprise",
   title: "ok, the real one",
-  text: "i don't have a perfect list, because the real reason is just that it's you. 3 months in and i still get a little dumb when you walk in. not planning on that changing.",
+  text: "no list covers it. i miss you every single day because you make my life better just by being in it. next time i see you i'm not letting go for a while.",
 };
 
 
