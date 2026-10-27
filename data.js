@@ -13,6 +13,27 @@ const timeline = [
   // pos (optional) = which part of the photo stays visible when it's cropped, "x% y%"
   // the date field can be a real date or just a label. swap in real dates when you have them
   {
+    date: "library date no. 1",
+    caption: "the hoco proposal. fountain, a sign, and me trying to act normal. you said yes, thank god",
+    img: "images/proposal-sign.jpg",
+    alt: "the two of us posing by the fountain with the hoco sign",
+    pos: "50% 40%",
+  },
+  {
+    date: "right before",
+    caption: "me holding the sign, you giving me the look. i was so nervous",
+    img: "images/proposal-before.jpg",
+    alt: "Andie holding the hoco sign while Yashu watches by the fountain",
+    pos: "50% 45%",
+  },
+  {
+    date: "the rest of that day",
+    caption: "then we took about forty selfies. you on my shoulder, tongue out, obviously",
+    img: "images/library-selfie.jpg",
+    alt: "Yashu resting her head on Andie's shoulder with her tongue out",
+    pos: "50% 40%",
+  },
+  {
     date: "grapevine mall",
     caption: "you with the biggest drink i've ever seen, tongue out like it's your job",
     img: "images/mall-drink.jpg",
@@ -41,8 +62,8 @@ const timeline = [
     pos: "50% 40%",
   },
   {
-    date: "library date",
-    caption: "we did this one twice. add what happened here",
+    date: "library date no. 2",
+    caption: "add what happened on the second one",
     img: "images/library.jpg",
     alt: "the two of us at the library",
   },

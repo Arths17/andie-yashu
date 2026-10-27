@@ -5,7 +5,8 @@ Drop your photos in this folder using these exact filenames, or change the `img`
 | file | where it shows up |
 | --- | --- |
 | `mall-*.jpg` | the four grapevine mall pages (done) |
-| `library.jpg` | library date, still needed |
+| `proposal-*.jpg`, `library-selfie.jpg` | library date 1, the hoco proposal (done) |
+| `library.jpg` | library date 2, still needed |
 | `hoco.jpg` | homecoming, still needed |
 | `og.jpg` | the preview picture when you text the link (see below) |
 
