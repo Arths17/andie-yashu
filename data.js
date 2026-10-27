@@ -21,7 +21,7 @@ const timeline = [
   },
   {
     date: "jul 30, still",
-    caption: "i couldn't stop reaching for your hand. i wasn't going to let go",
+    caption: "i didn't want to leave your hand",
     img: "images/mall-hand.jpg",
     alt: "Yashu sitting among the bargain bins while a hand reaches for hers",
     pos: "50% 30%",
