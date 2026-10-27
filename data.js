@@ -145,16 +145,8 @@ const surprise = {
 // title = the song name, note = your caption (your words, not lyrics)
 // swap these for the ones that actually mean something to you two
 const songs = [
-  // her favorite, so it's first. rewrite this caption in your own words
-  { title: "housewife", note: "your song. you turn it up the second it comes on, no warning." },
-  { title: "greedy", note: "first song you made me play twice in a row. i knew i was cooked." },
-  { title: "exes", note: "we both go loud on the same part in the car. neither of us can sing." },
-  { title: "you broke me first", note: "you sent me this before we were even a thing. so dramatic. i loved it." },
-  { title: "she's all i wanna be", note: "you getting ready for literally anything. icon behavior." },
-  { title: "run for the hills", note: "our official late-to-everything song." },
-  { title: "sports car", note: "windows down, you driving, me pretending to know every word." },
-  { title: "it's ok i'm ok", note: "for the days one of us is being dramatic. (it's you. it's me. it's both.)" },
-  { title: "just keep watching", note: "the one i'll think of every time i see you walk into a room." },
+  { title: "housewife", note: "your favorite. it's yours before it's ever ours." },
+  { title: "green lights", note: "you posted me with this for hoco. matching green and a song about green. i'm not saying it's fate, but." },
 ];
 
 
