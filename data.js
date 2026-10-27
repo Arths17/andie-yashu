@@ -11,69 +11,69 @@
 // if a photo is missing the page shows a "photo goes here" box instead of breaking
 const timeline = [
   // pos (optional) = which part of the photo stays visible when it's cropped, "x% y%"
-  // the date field can be a real date or just a label. swap in real dates when you have them
+  // date can be a real date or any little label you like
   {
-    date: "library date no. 1",
-    caption: "the hoco proposal. fountain, a sign, and me trying to act normal. you said yes, thank god",
-    img: "images/proposal-sign.jpg",
-    alt: "the two of us posing by the fountain with the hoco sign",
-    pos: "50% 40%",
-  },
-  {
-    date: "right before",
-    caption: "me holding the sign, you giving me the look. i was so nervous",
-    img: "images/proposal-before.jpg",
-    alt: "Andie holding the hoco sign while Yashu watches by the fountain",
-    pos: "50% 45%",
-  },
-  {
-    date: "the rest of that day",
-    caption: "then we took about forty selfies. you on my shoulder, tongue out, obviously",
-    img: "images/library-selfie.jpg",
-    alt: "Yashu resting her head on Andie's shoulder with her tongue out",
-    pos: "50% 40%",
-  },
-  {
-    date: "grapevine mall",
-    caption: "you with the biggest drink i've ever seen, tongue out like it's your job",
+    date: "jul 30",
+    caption: "the day i asked you out. you showed up with the biggest drink i've ever seen, tongue out like it's your job",
     img: "images/mall-drink.jpg",
     alt: "Yashu holding a huge drink in the mall with her tongue out",
     pos: "50% 30%",
   },
   {
-    date: "also grapevine",
+    date: "jul 30, still",
     caption: "me holding your hand off camera like a nerd",
     img: "images/mall-hand.jpg",
     alt: "Yashu sitting among the bargain bins while a hand reaches for hers",
     pos: "50% 30%",
   },
   {
-    date: "food court",
+    date: "jul 30, food court",
     caption: "you looking off like a movie scene. i was just staring",
     img: "images/mall-foodcourt.jpg",
     alt: "Yashu sitting at a table in the food court",
     pos: "50% 35%",
   },
   {
-    date: "same day",
+    date: "jul 30, same day",
     caption: "cheek kiss, and i'm making this face. no regrets",
     img: "images/mall-kiss.jpg",
     alt: "Yashu kissing Andie on the cheek in the food court",
     pos: "50% 40%",
   },
   {
-    date: "library date no. 2",
-    caption: "you fell asleep on me. i did not move, obviously",
-    img: "images/library.jpg",
-    alt: "Yashu asleep against Andie's shoulder at the library",
+    date: "aug 20",
+    caption: "library date no. 1 and the hoco proposal. fountain, a sign, me trying to act normal. you said yes, thank god",
+    img: "images/proposal-sign.jpg",
+    alt: "the two of us posing by the fountain with the hoco sign",
     pos: "50% 40%",
   },
   {
-    date: "hoco",
-    caption: "matching green. you covering my whole face for no reason, which is on brand",
+    date: "aug 20, right before",
+    caption: "me holding the sign, you giving me the look. i was so nervous",
+    img: "images/proposal-before.jpg",
+    alt: "Andie holding the hoco sign while Yashu watches by the fountain",
+    pos: "50% 45%",
+  },
+  {
+    date: "aug 20, after",
+    caption: "then we took about forty selfies. you on my shoulder, tongue out, obviously",
+    img: "images/library-selfie.jpg",
+    alt: "Yashu resting her head on Andie's shoulder with her tongue out",
+    pos: "50% 40%",
+  },
+  {
+    date: "sep 26",
+    caption: "hoco. matching green, and you covering my whole face for no reason, which is on brand",
     img: "images/hoco.jpg",
     alt: "Yashu in a green dress covering Andie's face with her hands at homecoming",
     pos: "50% 45%",
+  },
+  {
+    date: "oct 10",
+    caption: "library date no. 2. you fell asleep on me and i did not move, obviously",
+    img: "images/library.jpg",
+    alt: "Yashu asleep against Andie's shoulder at the library",
+    pos: "50% 40%",
   },
 ];
 
