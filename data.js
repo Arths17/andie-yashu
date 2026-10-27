@@ -105,7 +105,7 @@ const reasons = [
   },
   {
     front: "f1 talk with you",
-    back: "we start on f1 and end up laughing about random stuff for an hour. my favorite conversations.",
+    back: "you love max verstappen (du du du du du du) and i love that you do. we start on f1 and end up laughing about random stuff for an hour.",
   },
   {
     front: "you helped me lock in",
