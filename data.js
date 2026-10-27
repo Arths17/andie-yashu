@@ -14,14 +14,14 @@ const timeline = [
   // date can be a real date or any little label you like
   {
     date: "jul 30",
-    caption: "the day i asked you out. you showed up with the biggest drink i've ever seen, tongue out like it's your job",
+    caption: "the day i asked you out. you looked so cute holding that giant drink, and i still can't believe you said yes",
     img: "images/mall-drink.jpg",
     alt: "Yashu holding a huge drink in the mall with her tongue out",
     pos: "50% 30%",
   },
   {
     date: "jul 30, still",
-    caption: "me holding your hand off camera like a nerd",
+    caption: "i couldn't stop reaching for your hand. i wasn't going to let go",
     img: "images/mall-hand.jpg",
     alt: "Yashu sitting among the bargain bins while a hand reaches for hers",
     pos: "50% 30%",
