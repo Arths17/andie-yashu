@@ -85,7 +85,7 @@ const timeline = [
 const reasons = [
   {
     front: "you listen to me yap",
-    back: "you didn't even know what DCI was and you sat through all of it anyway. you let me talk whenever i need to.",
+    back: "you let me talk whenever i need to, even about stuff you don't know anything about, and you never make me feel like too much.",
   },
   {
     front: "you're so caring",
