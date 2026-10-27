@@ -63,7 +63,7 @@ const timeline = [
   },
   {
     date: "sep 26",
-    caption: "hoco. matching green, and you covering my whole face for no reason, which is on brand",
+    caption: "hoco. matching green, and you covering my whole face for no reason. still the cutest thing ever",
     img: "images/hoco.jpg",
     alt: "Yashu in a green dress covering Andie's face with her hands at homecoming",
     pos: "50% 45%",
