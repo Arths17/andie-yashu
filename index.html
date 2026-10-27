@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>3 months with you</title>
+
+  <!-- keeps this out of google. it's ours -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="i made you a thing. open it.">
+
+  <!-- link preview (imessage reads these). change the words if you want.
+       after you deploy, swap og:image and add og:url using the FULL https:// address,
+       imessage ignores relative paths -->
+  <meta property="og:title" content="3 months with you">
+  <meta property="og:description" content="i made you a thing. open it.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f7efe0">
+
+  <!-- tiny hand-drawn heart as the tab icon -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 90 C20 64 5 44 16 26 C27 8 46 14 50 31 C57 12 79 8 89 25 C99 44 80 68 51 92' fill='%238e1b2e'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@500;700&family=Karla:wght@400;700&family=Special+Elite&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- lets the css know js is running, so the fade-ins don't hide stuff if it isn't -->
+  <script>document.documentElement.className = "js";</script>
+</head>
+<body>
+
+<noscript><p class="nojs">this one needs javascript turned on, sorry. i promise it's worth it.</p></noscript>
+
+<!-- doodle library. everything below is drawn wobbly on purpose, reuse with <use href="#name"> -->
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="heart" viewBox="0 0 100 100"><path vector-effect="non-scaling-stroke" d="M50 90 C20 64 5 44 16 26 C27 8 46 14 50 31 C57 12 79 8 89 25 C99 44 80 68 51 92 L47 86"/></symbol>
+    <symbol id="star" viewBox="0 0 100 100"><path vector-effect="non-scaling-stroke" d="M48 6 L61 38 L95 40 L68 60 L79 94 L49 73 L21 92 L31 60 L4 38 L38 37 L51 10"/></symbol>
+    <symbol id="sparkle" viewBox="0 0 100 100"><path vector-effect="non-scaling-stroke" d="M50 5 C52 30 70 48 95 50 C70 53 52 70 50 95 C47 70 30 52 5 49 C30 47 47 30 51 8"/></symbol>
+    <symbol id="squiggle" viewBox="0 0 220 14" preserveAspectRatio="none"><path vector-effect="non-scaling-stroke" d="M3 8 C20 2 30 13 52 7 S90 3 110 9 S160 12 180 6 S205 5 217 8"/></symbol>
+    <symbol id="arrow" viewBox="0 0 130 70"><path vector-effect="non-scaling-stroke" d="M4 62 C28 14 76 4 120 30"/><path vector-effect="non-scaling-stroke" d="M100 14 L122 32 L96 44"/></symbol>
+    <symbol id="scribble-circle" viewBox="0 0 240 130" preserveAspectRatio="none"><path vector-effect="non-scaling-stroke" d="M30 70 C22 30 80 8 135 12 C200 16 232 50 205 88 C180 122 90 124 45 105 C15 92 12 55 58 28 C70 21 85 17 100 15"/></symbol>
+  </defs>
+</svg>
+
+
+<!-- ================= 1. HERO ================= -->
+<header class="hero" id="top">
+  <p class="hero-note">i made you a website. yes, really. scroll.</p>
+
+  <div class="title-wrap">
+    <h1>
+      <span class="big"><span class="three">3</span> months</span>
+      <span class="with">with you</span>
+    </h1>
+    <div class="sticker" aria-hidden="true"><span>still<br>obsessed</span></div>
+  </div>
+
+  <!-- her name gets filled in from CONFIG in script.js -->
+  <p class="her-name">
+    <span class="for">for</span> <span data-her>[HER NAME]</span>
+    <svg class="doodle" aria-hidden="true"><use href="#squiggle"/></svg>
+  </p>
+
+  <div class="counters">
+    <div class="sticky">
+      <p class="sticky-top">we've been together</p>
+      <p class="sticky-big" id="months-days">counting...</p>
+      <p class="sticky-small">real calendar months btw, not 30 day math. i checked.</p>
+    </div>
+
+    <div class="stamp">
+      <p class="stamp-label">total time</p>
+      <p class="stamp-days"><span id="total-days">0</span> days</p>
+      <p class="stamp-clock" id="clock">00h 00m 00s</p>
+      <p class="stamp-since">since <span id="since-date">july 30</span></p>
+      <p class="live-note">it's live. watch it go
+        <svg class="doodle" aria-hidden="true"><use href="#arrow"/></svg>
+      </p>
+    </div>
+  </div>
+</header>
+
+
+<main>
+
+<!-- ================= 2. COUNTDOWN ================= -->
+<section class="countdown torn" id="countdown" aria-label="anniversary countdown">
+
+  <div id="cd-before">
+    <h2 class="cd-title">almost there</h2>
+    <div class="cd-number">
+      <svg class="doodle circle" aria-hidden="true"><use href="#scribble-circle"/></svg>
+      <span id="days-left">0</span>
+    </div>
+    <p class="cd-unit" id="days-left-label">days left</p>
+    <p class="cd-note">till we hit 3 months. <span id="anniv-date">october 30</span>. i've had it circled for a while.</p>
+  </div>
+
+  <div id="cd-after" hidden>
+    <h2 class="cd-happy">happy<br>3 months</h2>
+    <p class="cd-note">3 whole months and you haven't run away yet. i'm counting that as a win for both of us.</p>
+    <button type="button" class="again" id="confetti-btn">do it again</button>
+  </div>
+
+  <svg class="doodle cd-star" aria-hidden="true"><use href="#star"/></svg>
+  <svg class="doodle cd-sparkle" aria-hidden="true"><use href="#sparkle"/></svg>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+</section>
+
+
+<!-- ================= 3. TIMELINE ================= -->
+<section class="timeline-section" aria-labelledby="timeline-title">
+  <h2 class="section-title" id="timeline-title">how we got <span class="mark">here</span></h2>
+  <p class="section-note">scrapbook pages, in order. yes i kept the receipts.</p>
+
+  <!-- filled in from the timeline array in data.js -->
+  <ol class="timeline" id="timeline"></ol>
+
+  <p class="to-be-continued">to be continued
+    <svg class="doodle" aria-hidden="true"><use href="#heart"/></svg>
+  </p>
+</section>
+
+
+<!-- ================= 4. REASONS ================= -->
+<section class="reasons-section" aria-labelledby="reasons-title">
+  <div class="reasons-head">
+    <h2 class="section-title" id="reasons-title">reasons i<br>like you a lot</h2>
+    <p class="section-note">tap a card. there's a surprise at the end.</p>
+    <p class="swipe" aria-hidden="true">swipe
+      <svg class="doodle" aria-hidden="true"><use href="#arrow"/></svg>
+    </p>
+  </div>
+
+  <!-- filled in from the reasons array in data.js -->
+  <ul class="reasons" id="reasons"></ul>
+</section>
+
+
+<!-- ================= 5. TATE CORNER ================= -->
+<section class="tate torn" aria-labelledby="tate-title">
+  <div class="tate-inner">
+    <h2 class="cutout" id="tate-title"><span class="c1">tate</span> <span class="c2">corner</span></h2>
+    <p class="tate-note">songs that are basically you. or us. or you screaming in my passenger seat.</p>
+    <p class="warning">warning: contains feelings</p>
+
+    <!-- filled in from the songs array in data.js -->
+    <ol class="tracklist" id="tracklist"></ol>
+
+    <!-- shows up only if you paste a spotify embed link in CONFIG (script.js) -->
+    <div class="spotify" id="spotify"></div>
+  </div>
+  <svg class="doodle tate-sparkle" aria-hidden="true"><use href="#sparkle"/></svg>
+</section>
+
+
+<!-- ================= 6. LETTER ================= -->
+<section class="letter-section" aria-labelledby="letter-title">
+  <h2 class="section-title" id="letter-title">one more thing</h2>
+
+  <div class="letter tape" id="letter">
+    <div id="letter-text"></div>
+    <p class="signoff" id="signoff">
+      <span class="yours" id="yours">yours,</span>
+      <span class="sig" data-me>[MY NAME]</span>
+      <svg class="doodle" aria-hidden="true"><use href="#heart"/></svg>
+    </p>
+  </div>
+  <p class="skip-hint">(tap the letter to skip the typing, i won't be offended)</p>
+</section>
+
+</main>
+
+<footer class="footer">
+  <p>made with too many tabs open, for <span data-her>[HER NAME]</span></p>
+</footer>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

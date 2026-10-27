@@ -1,0 +1,130 @@
+// ============================================================
+// all the stuff you swap out lives in here. names and dates are in script.js (CONFIG).
+// everything below is placeholder, rewrite it in your own words.
+// ============================================================
+
+
+// ---------- TIMELINE ----------
+// one object per scrapbook page, oldest first.
+// img: drop the photo in /images and match the filename (see images/README.md)
+// alt: describe the photo in a few words (for screen readers)
+// if a photo is missing the page shows a "photo goes here" box instead of breaking
+const timeline = [
+  {
+    date: "jul 30",
+    caption: "first date. you got there before me and acted like it was a coincidence",
+    img: "images/first-date.jpg",
+    alt: "the two of us at the table on our first date",
+  },
+  {
+    date: "aug 9",
+    caption: "first kiss. we both said 'ok' after like it was a business deal",
+    img: "images/first-kiss.jpg",
+    alt: "a blurry photo from the night of our first kiss",
+  },
+  {
+    date: "sep 5",
+    caption: "the road trip. 40 minutes lost because i trusted my own directions",
+    img: "images/trip.jpg",
+    alt: "you at the window seat on our road trip",
+  },
+  {
+    date: "sep 22",
+    caption: "the shopping cart incident. we are not explaining this to anyone",
+    img: "images/inside-joke.jpg",
+    alt: "the two of us cracking up in a grocery store",
+  },
+  {
+    date: "oct 14",
+    caption: "a regular tuesday that somehow turned into one of the best days",
+    img: "images/tuesday.jpg",
+    alt: "a casual photo of us on an ordinary tuesday",
+  },
+];
+
+
+// ---------- REASONS ----------
+// front = the short version you see first, back = the longer one after you tap.
+// keep the back under ~150 characters or it won't fit on the card.
+// you can add or remove as many as you want
+const reasons = [
+  {
+    front: "your laugh",
+    back: "you start laughing before you finish the story and then can't finish it. best part of my day, every time.",
+  },
+  {
+    front: "you're always cold",
+    back: "and you steal my hoodie like it's a law. i stopped pretending i want it back.",
+  },
+  {
+    front: "car karaoke",
+    back: "full volume, zero shame, hitting every note except the actual notes. i'd drive anywhere for it.",
+  },
+  {
+    front: "you remember the small stuff",
+    back: "my order, my dumb stories, the name of my cousin's dog. nobody does that. you do it casually.",
+  },
+  {
+    front: "you're bossy about food",
+    back: "'no, get the other one' and you're right every single time. it's annoying and i love it.",
+  },
+  {
+    front: "your 2am texts",
+    back: "half sentences, no punctuation, completely unhinged. my favorite thing in my phone.",
+  },
+  {
+    front: "kind of intimidating",
+    back: "until you smile and it's just you being a goofball. i got lucky and got to see both.",
+  },
+  {
+    front: "you dance while the food heats up",
+    back: "no music on, just vibes. i pretend i'm busy so i can keep watching.",
+  },
+  {
+    front: "you make me do things",
+    back: "go places, try stuff, get off the couch. honestly it's your fault i have a social life now.",
+  },
+  {
+    front: "you picked me",
+    back: "still can't believe it. i'm not going to ask for a recount.",
+  },
+];
+
+// the last card, the bigger one
+const surprise = {
+  front: "tap for a surprise",
+  title: "ok, the real one",
+  text: "i don't have a perfect list, because the real reason is just that it's you. 3 months in and i still get a little dumb when you walk in. not planning on that changing.",
+};
+
+
+// ---------- TATE CORNER ----------
+// title = the song name, note = your caption (your words, not lyrics)
+// swap these for the ones that actually mean something to you two
+const songs = [
+  // her favorite, so it's first. rewrite this caption in your own words
+  { title: "housewife", note: "your song. you turn it up the second it comes on, no warning." },
+  { title: "greedy", note: "first song you made me play twice in a row. i knew i was cooked." },
+  { title: "exes", note: "we both go loud on the same part in the car. neither of us can sing." },
+  { title: "you broke me first", note: "you sent me this before we were even a thing. so dramatic. i loved it." },
+  { title: "she's all i wanna be", note: "you getting ready for literally anything. icon behavior." },
+  { title: "run for the hills", note: "our official late-to-everything song." },
+  { title: "sports car", note: "windows down, you driving, me pretending to know every word." },
+  { title: "it's ok i'm ok", note: "for the days one of us is being dramatic. (it's you. it's me. it's both.)" },
+  { title: "just keep watching", note: "the one i'll think of every time i see you walk into a room." },
+];
+
+
+// ---------- CLOSING LETTER ----------
+// each string is a paragraph. a "hey [her name]," line gets added on top automatically
+// and it's signed with your name from CONFIG, so don't add those here.
+// keep it short, it types out one letter at a time
+const letter = [
+  "i'm bad at this stuff so i made a website instead, which is somehow the more embarrassing choice.",
+  "three months ago i didn't know what your face does when you're trying not to laugh. now i can spot it from across a room, and it's my favorite thing.",
+  "thanks for putting up with me. the 1am voice memos, the bad directions, letting me pick the movie (i know you let me). i like who i am around you.",
+  "anyway. happy 3 months. i'd like about a hundred more.",
+];
+
+// the little line right above your name at the bottom of the letter
+const signoff = "yours (obviously),";
