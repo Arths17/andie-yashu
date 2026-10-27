@@ -4,18 +4,16 @@ Drop your photos in this folder using these exact filenames, or change the `img`
 
 | file | where it shows up |
 | --- | --- |
-| `first-date.jpg` | timeline, first entry |
-| `first-kiss.jpg` | timeline, second entry |
-| `trip.jpg` | timeline, third entry |
-| `inside-joke.jpg` | timeline, fourth entry |
-| `tuesday.jpg` | timeline, fifth entry |
+| `mall-*.jpg` | the four grapevine mall pages (done) |
+| `library.jpg` | library date, still needed |
+| `hoco.jpg` | homecoming, still needed |
 | `og.jpg` | the preview picture when you text the link (see below) |
 
 If a photo is missing, the page shows a "photo goes here" box with the filename it's looking for, so you can tell what's still empty.
 
 ## tips
 
-- Timeline photos get cropped to a square, so keep faces near the middle.
+- Timeline photos get cropped to a 4:5 portrait, so keep faces near the middle.
 - Around 1000px on the long side is plenty. Aim for under 300KB each so it loads fast on her phone.
 - iPhone photos are often `.heic`. Export or convert them to `.jpg` first, browsers won't show heic.
 - Adding more entries? Add the photo here and a new object in the `timeline` array in `data.js`.

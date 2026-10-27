@@ -211,6 +211,7 @@ timeline.forEach((item, i) => {
     small.textContent = item.img;
     photo.append(small);
   });
+  if (item.pos) img.style.objectPosition = item.pos;
   img.src = item.img;
   photo.append(img);
 

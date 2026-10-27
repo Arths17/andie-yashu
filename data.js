@@ -10,35 +10,47 @@
 // alt: describe the photo in a few words (for screen readers)
 // if a photo is missing the page shows a "photo goes here" box instead of breaking
 const timeline = [
+  // pos (optional) = which part of the photo stays visible when it's cropped, "x% y%"
+  // the date field can be a real date or just a label. swap in real dates when you have them
   {
-    date: "jul 30",
-    caption: "first date. you got there before me and acted like it was a coincidence",
-    img: "images/first-date.jpg",
-    alt: "the two of us at the table on our first date",
+    date: "grapevine mall",
+    caption: "you with the biggest drink i've ever seen, tongue out like it's your job",
+    img: "images/mall-drink.jpg",
+    alt: "Yashu holding a huge drink in the mall with her tongue out",
+    pos: "50% 30%",
   },
   {
-    date: "aug 9",
-    caption: "first kiss. we both said 'ok' after like it was a business deal",
-    img: "images/first-kiss.jpg",
-    alt: "a blurry photo from the night of our first kiss",
+    date: "also grapevine",
+    caption: "me holding your hand off camera like a nerd",
+    img: "images/mall-hand.jpg",
+    alt: "Yashu sitting among the bargain bins while a hand reaches for hers",
+    pos: "50% 30%",
   },
   {
-    date: "sep 5",
-    caption: "the road trip. 40 minutes lost because i trusted my own directions",
-    img: "images/trip.jpg",
-    alt: "you at the window seat on our road trip",
+    date: "food court",
+    caption: "you looking off like a movie scene. i was just staring",
+    img: "images/mall-foodcourt.jpg",
+    alt: "Yashu sitting at a table in the food court",
+    pos: "50% 35%",
   },
   {
-    date: "sep 22",
-    caption: "the shopping cart incident. we are not explaining this to anyone",
-    img: "images/inside-joke.jpg",
-    alt: "the two of us cracking up in a grocery store",
+    date: "same day",
+    caption: "cheek kiss, and i'm making this face. no regrets",
+    img: "images/mall-kiss.jpg",
+    alt: "Yashu kissing Andie on the cheek in the food court",
+    pos: "50% 40%",
   },
   {
-    date: "oct 14",
-    caption: "a regular tuesday that somehow turned into one of the best days",
-    img: "images/tuesday.jpg",
-    alt: "a casual photo of us on an ordinary tuesday",
+    date: "library date",
+    caption: "we did this one twice. add what happened here",
+    img: "images/library.jpg",
+    alt: "the two of us at the library",
+  },
+  {
+    date: "hoco",
+    caption: "add what happened here",
+    img: "images/hoco.jpg",
+    alt: "the two of us at homecoming",
   },
 ];
 

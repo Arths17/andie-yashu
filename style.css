@@ -452,7 +452,7 @@ body {
 .entry:nth-child(even) .polaroid { margin-left: auto; }
 
 .photo {
-  aspect-ratio: 1 / 1;
+  aspect-ratio: 4 / 5;
   overflow: hidden;
   background: var(--cream-dark);
 }
