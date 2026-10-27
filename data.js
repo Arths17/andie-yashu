@@ -69,9 +69,10 @@ const timeline = [
   },
   {
     date: "hoco",
-    caption: "add what happened here",
+    caption: "matching green. you covering my whole face for no reason, which is on brand",
     img: "images/hoco.jpg",
-    alt: "the two of us at homecoming",
+    alt: "Yashu in a green dress covering Andie's face with her hands at homecoming",
+    pos: "50% 45%",
   },
 ];
 
