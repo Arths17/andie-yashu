@@ -88,6 +88,10 @@ const reasons = [
     back: "you let me talk whenever i need to, even about stuff you don't know anything about, and you never make me feel like too much.",
   },
   {
+    front: "ms carnation",
+    back: "you told me carnations were your favorite. my notes about you were titled that, then i started calling you it too. still yours.",
+  },
+  {
     front: "you're so caring",
     back: "you notice when i need someone and you're just there. every single time.",
   },
