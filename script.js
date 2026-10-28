@@ -72,6 +72,8 @@ $("#yours").textContent = signoff;
 // ---------- 1. time together + 2. countdown ----------
 let confettiFired = false;
 let celebrating = false;
+let lastState = "";
+let cdVisible = false;
 
 function tick() {
   const now = getNow();
@@ -88,15 +90,23 @@ function tick() {
   $("#total-days").textContent = totalDays;
   $("#clock").textContent = `${pad(now.getHours())}h ${pad(now.getMinutes())}m ${pad(now.getSeconds())}s`;
 
-  // countdown
+  // countdown: before, day 90, or the real thing
   const left = dayDiff(now, anniversary);
+  const day90 = totalDays === 90 && left > 0;
   celebrating = left <= 0;
-  $("#cd-before").hidden = celebrating;
+  $("#cd-before").hidden = celebrating || day90;
+  $("#cd-day90").hidden = !day90;
   $("#cd-after").hidden = !celebrating;
-  if (!celebrating) {
+  if (!celebrating && !day90) {
     $("#days-left").textContent = left;
     $("#days-left-label").textContent = left === 1 ? "day left" : "days left";
   }
+  if (day90) $("#d90-left").textContent = plural(left, "day");
+
+  // if the day flips while she's looking at this section, pop it right then
+  const state = celebrating ? "after" : day90 ? "day90" : "before";
+  if (lastState && state !== lastState && state !== "before" && cdVisible) { confettiFired = true; confettiBurst(); }
+  lastState = state;
 }
 tick();
 setInterval(tick, 1000);
@@ -163,10 +173,12 @@ function confettiBurst() {
 }
 
 $("#confetti-btn").addEventListener("click", confettiBurst);
+$("#confetti-btn-90").addEventListener("click", confettiBurst);
 
 // pop it the first time the section is on screen, only if the day has come
 new IntersectionObserver((entries) => {
-  if (entries[0].isIntersecting && celebrating && !confettiFired) {
+  cdVisible = entries[0].isIntersecting;
+  if (cdVisible && $("#cd-before").hidden && !confettiFired) {
     confettiFired = true;
     confettiBurst();
   }
