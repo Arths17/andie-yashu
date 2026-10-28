@@ -150,6 +150,7 @@ const surprise = {
 // swap these for the ones that actually mean something to you two
 const songs = [
   { title: "housewife", note: "your favorite. it's yours before it's ever ours." },
+  { title: "miss possessive", note: "my song. i'm possessive, you're kind of possessive too. we're a matching set." },
   { title: "green lights", note: "you posted me with this for hoco. matching green and a song about green. i'm not saying it's fate, but." },
 ];
 
