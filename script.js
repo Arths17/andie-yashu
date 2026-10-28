@@ -12,7 +12,7 @@ const CONFIG = {
 
   // optional. in spotify hit share > embed, copy the src link, paste it here.
   // looks like "https://open.spotify.com/embed/playlist/XXXXXXXX". leave "" to hide the player
-  spotifyEmbed: "",
+  spotifyEmbed: "https://open.spotify.com/embed/playlist/76Co0sV4MKrZ1ueWhjzShQ",
 };
 
 // want to preview the anniversary version? add ?now=2026-10-30 to the url
