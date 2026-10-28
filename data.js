@@ -49,14 +49,14 @@ const timeline = [
   },
   {
     date: "aug 20, end of the night",
-    caption: "and then i pulled out a sign. me holding it, you giving me the look. i was so nervous",
+    caption: "end of the night. i'm getting handed the sign and you have no idea. i'm trying so hard to act normal",
     img: "images/proposal-before.jpg",
     alt: "Andie holding the hoco sign while Yashu watches by the fountain",
     pos: "50% 45%",
   },
   {
     date: "aug 20, hoco proposal",
-    caption: "fountain, a sign, me trying to act normal. you said yes, thank god",
+    caption: "and then you saw it and said yes. thank god",
     img: "images/proposal-sign.jpg",
     alt: "the two of us posing by the fountain with the hoco sign",
     pos: "50% 40%",
